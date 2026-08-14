@@ -48,7 +48,7 @@ image = (
         "fastapi[standard]",
         "diffusers==0.39.0",
         "transformers==5.4.0",
-        "safetensors==0.7.0",
+        "safetensors==0.8.0",
         "loguru==0.7.3",
         "pillow==12.1.1",
         "accelerate==1.13.0",
