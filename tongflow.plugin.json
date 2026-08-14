@@ -1,0 +1,31 @@
+{
+    "plugin": {
+        "name": "Krea 2 Turbo",
+        "description": "Text-to-image generation with Krea 2 Turbo (open-weights 12B DiT, 8-step distilled).",
+        "icon": "/plugins/tongflow-modal-krea2.svg"
+    },
+    "env": [
+        {
+            "key": "MODAL_TOKEN_ID",
+            "required": true,
+            "description": "Modal token id",
+            "url": "https://modal.com/settings/tokens"
+        },
+        {
+            "key": "MODAL_TOKEN_SECRET",
+            "required": true,
+            "description": "Modal token secret (paired with MODAL_TOKEN_ID)"
+        },
+        {
+            "key": "HF_TOKEN",
+            "required": true,
+            "description": "Hugging Face token with access to the gated krea/Krea-2-Turbo repo (accept the Krea 2 Community License first)",
+            "url": "https://huggingface.co/krea/Krea-2-Turbo"
+        },
+        {
+            "key": "TONGFLOW_MODAL_CALL_TIMEOUT_S",
+            "default": "2400",
+            "description": "Max seconds to wait for a Modal call"
+        }
+    ]
+}
